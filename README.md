@@ -85,30 +85,6 @@ Create a `.env` file inside the **Backend/** folder.
 | JWT_EXPIRES_IN | JWT token expiration time | 7d |
 | CANCELLATION_MIN_HOURS_BEFORE_START | Minimum hours required before slot start to cancel | 2 |
 
-### Security Reminder
-
-Never commit real secrets to the repository.
-
-Use this pattern:
-
-```
-Backend/.env.example
-Backend/.env
-```
-
-Example `.env.example`:
-
-```
-PORT=3001
-MONGODB_URI=mongodb://localhost:27017/smart-appointments
-JWT_SECRET=your-secret
-JWT_EXPIRES_IN=7d
-CANCELLATION_MIN_HOURS_BEFORE_START=2
-```
-
-Add `.env` to `.gitignore`.
-
----
 
 # Running the Project Locally
 
